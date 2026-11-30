@@ -40,11 +40,11 @@ login system is using JSON Web Token, a secret key is required and an expiration
 ```py
 >>> import secrets
 >>> secrets.token_hex(16)
-'9292f79e10ed7ed03ffad66d196217c4'
+'<32-hex-character-string>'
 ```
 
 ```text
-JWT_SECRET_KEY=9292f79e10ed7ed03ffad66d196217c4
+JWT_SECRET_KEY=<output-of-secrets.token_hex>
 JWT_EXPIRATION_TIME=1800
 ```
 
