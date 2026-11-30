@@ -17,6 +17,7 @@ COPY --from=ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55
 # Enable bytecode compilation
 ENV UV_COMPILE_BYTECODE=1
 
+
 # Copy from the cache instead of linking since it's a mounted volume
 ENV UV_LINK_MODE=copy
 
