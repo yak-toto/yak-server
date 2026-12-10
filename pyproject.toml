@@ -33,7 +33,7 @@ classifiers = [
 dependencies = [
     "PyJWT ==2.15.1",
     "argon2-cffi ==25.1.0",
-    "fastapi ==0.165.1",
+    "fastapi ==0.165.2",
     "uvicorn==0.55.0",
     "click ==8.5.1",
     "SQLAlchemy[postgresql-psycopgbinary] ==2.1.10",
