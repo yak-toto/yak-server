@@ -55,7 +55,7 @@ dev = [
     "prek==0.6.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pytest-env==1.8.8",
+    "pytest-env==1.9.0",
     "uvicorn[standard]==0.55.0",
 ]
 type-checking = [
