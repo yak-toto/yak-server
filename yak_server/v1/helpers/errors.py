@@ -36,7 +36,7 @@ if TYPE_CHECKING:
 logger = logging.getLogger(__name__)
 
 
-class YakHTTPException(Exception):  # ruff:ignore[error-suffix-on-exception-name]
+class YakHTTPException(Exception):  # ruff:ignore[exception-class-without-error-suffix]
     def __init__(self, status_code: int, detail: str, error_code: ErrorCode) -> None:
         super().__init__(detail)
         self.status_code = status_code
