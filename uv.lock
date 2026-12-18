@@ -1839,7 +1839,7 @@ wheels = [
 
 [[package]]
 name = "yak-server"
-version = "0.99.2"
+version = "0.99.3"
 source = { editable = "." }
 dependencies = [
     { name = "alembic" },
